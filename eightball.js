@@ -4,6 +4,7 @@ const { Client, GatewayIntentBits } = require('discord.js');
 const yesAnswers = [
     "# Nat 20 levels of yes.",
     "# Yes.",
+	"# Yah.",
     "# Oh yeah. Ohhhhhh yeah.",
     "# It is certain.",
 	"# Without a doubt.",
@@ -12,19 +13,31 @@ const yesAnswers = [
 	"# Most likely.",
 	"# Probably.",
 	"# More likely than not.",
+	"# Shiit. Maybe? Damn. That's a good question. Like probably.",
+	"# Okayyy... I'll tell you but don't get mad at meeee... :<... yeah",
+	"# ...I guess...",
+	"# The Prophecy says yes.",
+	"# ...Mm. Yeah. Weirdly, yeah.",
+	"# Yeah but don't make it weird",
+	"# Proooobably but maybe ask again just to be sure. Or don't. I mean I don't care.",
 ];
 
 const maybeAnswers = [
     "# Maybe.",
     "# Outlook unclear.",
-    "# Unsure.",
-	"# Maybe not."
+    "# I DON'T KNOW I'M SORRY",
+	"# Why would you ask me that",
+	"# Are you sure THAT'S the question you wanna ask?",
+	"# Maybe not.",
+	"# You already know the answer, coward.",
+	"# the hunger",
 ];
 
 const noAnswers = [
 	"# Nat 1 levels of no.",
 	"# NO. No, absolutely not, holy shit.",
     "# No.",
+	"# Nah.",
     "# Absolutely not.",
 	"# Certainly not.",
 	"# More unlikely than not.",
@@ -33,6 +46,12 @@ const noAnswers = [
 	"# Most likely not.",
 	"# Not yet, but the future is bright.",
 	"# No, definitely not.",
+	"# Okayyy... I'll tell you but don't get mad at meeee... :<... no",
+	"# ...I guess not...",
+	"# The Prophecy says no.",
+	"# Oof, no. Swing and a miss.",
+	"# Not in this timeline, but somewhere out there, yeah.",
+	"# Proooooobably not but maybe ask again just to be sure. Or don't. I mean I don't care.",
 ];
 
 const whyAnswers = [
